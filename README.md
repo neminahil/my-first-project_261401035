@@ -1,2 +1,7 @@
-# my-first-project_261401035
-My first github respository
+# My First Project
+## About This is my first GitHub repository created in ICT Lab.
+
+## Student Info 
+- Name: [Noor e Minahil] 
+- Program: BSIT 
+- Date: October, 2025 
