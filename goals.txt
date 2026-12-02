@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 My Learning Goals: 
 1. Master version control with Git 
 2. Learn web development 
 3. Build software projects 
+======= 
+
+>>>>>>> 0f49b842d1b1ea08136dbbe76785933e1c102c1f
